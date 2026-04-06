@@ -1,18 +1,51 @@
+<script setup>
+import Header from "./Header.vue"
+import Footer from "./Footer.vue"
+import { useI18n } from "vue-i18n"
+
+const { locale } = useI18n()
+
+function changeLanguage(lang) {
+  locale.value = lang
+  localStorage.setItem('locale', lang)
+}
+</script>
+
 <template>
-	<Header></Header>
-	<div class="main">
-		<router-view></router-view>
-	</div>
-	<Footer></Footer>
+  <Header />
+  <div class="language-selector">
+    <button @click="changeLanguage('en')">English</button>
+    <button @click="changeLanguage('fr')">Français</button>
+  </div>
+
+  <main>
+    <router-view />
+  </main>
+
+  <Footer />
+  <template>
+  <div>
+    <Header />
+    <nav>
+      <router-link to="/">{{ $t('home.title') }}</router-link>
+      <router-link to="/about">{{ $t('about.title') }}</router-link>
+      <router-link to="/contact">{{ $t('contact.title') }}</router-link>
+      <router-link to="/help">{{ $t('help.title') }}</router-link>
+    </nav>
+    <router-view />
+    <Footer />
+  </div>
+  <nav class="flex flex-col md:flex-row md:justify-between p-4 bg-gray-100">
+    <router-link class="mb-2 md:mb-0" to="/">{{ $t('home.title') }}</router-link>
+    <router-link class="mb-2 md:mb-0" to="/about">{{ $t('about.title') }}</router-link>
+    <router-link class="mb-2 md:mb-0" to="/contact">{{ $t('contact.title') }}</router-link>
+    <router-link to="/help">{{ $t('help.title') }}</router-link>
+  </nav>
+  <router-view />
 </template>
 
-<script>
-	import Header from "./Header";
-	import Footer from "./Footer";
-	export default {
-		components: { Header, Footer },
-	};
-</script>
+</template>
+
 
 <style lang="css">
 	/* GLOBAL STYLES */
@@ -79,4 +112,22 @@
 	footer span {
 		color: red;
 	}
+
+	.language-selector {
+     margin-left: auto;
+     padding: 5px;
+     font-size: 14px;
+}
+
+.language-selector {
+  margin-left: auto;
+  padding: 10px;
+}
+.language-selector button {
+  margin: 0 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+
 </style>

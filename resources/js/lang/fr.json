@@ -1,0 +1,249 @@
+{
+  "home": {
+    "title": "Bienvenue chez Services Saleniet Inc.",
+    "subtitle": "Peinture et nettoyage professionnels pour votre maison ou entreprise.",
+    "cta": "Contactez-nous"
+  }, 
+  "about": {
+    "title": "À propos de nous",
+    "content": "Nous offrons des services de peinture et de nettoyage de haute qualité, adaptés à vos besoins."
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "email": "E-mail",
+    "phone": "Téléphone"
+  },
+  "help": {
+    "title": "Aide & Support",
+    "faq": "Foire aux questions",
+    "support": "Besoin d'aide ? Contactez notre équipe de support."
+  },
+
+   "testimonials": {
+     "title": "Ce que disent nos clients",
+     "subtitle": "Commentaires des propriétaires à Montréal.",
+     "location": "Montréal, QC",
+         "items": [
+      {
+        "name": "Marie Dupont",
+        "city": "Montréal",
+        "text": "L’équipe de Services Saleniet a fait un travail exceptionnel pour la peinture intérieure de ma maison. Ils sont arrivés à l’heure, ont travaillé avec beaucoup de soin et le résultat final est magnifique. Je les recommande vivement."
+      },
+      {
+        "name": "Jean-Pierre Martin",
+        "city": "Laval",
+        "text": "Nous avons engagé Services Saleniet pour le nettoyage résidentiel et nous sommes très satisfaits. La maison est impeccable et le service est très professionnel. Nous referons appel à eux sans hésitation."
+      },
+      {
+        "name": "Sophie Tremblay",
+        "city": "Longueuil",
+        "text": "Service rapide, efficace et très professionnel. L’équipe a transformé l’apparence extérieure de notre maison avec une nouvelle peinture. Le résultat dépasse nos attentes."
+      },
+      {
+        "name": "Daniel Gagnon",
+        "city": "Montréal",
+        "text": "Excellente expérience avec Services Saleniet. L’équipe est très respectueuse, travaille proprement et termine le projet dans les délais prévus. Je recommande leurs services."
+      },
+      {
+        "name": "Isabelle Roy",
+        "city": "Brossard",
+        "text": "Nous avons utilisé leurs services pour le nettoyage et la rénovation extérieure. Le résultat est fantastique. Une équipe très fiable et attentive aux détails."
+      },
+      {
+        "name": "Luc Deschamps",
+        "city": "Montréal",
+        "text": "Services Saleniet a fait un travail remarquable sur la peinture extérieure de notre maison. L’équipe est professionnelle, organisée et très attentive aux détails. Nous sommes très satisfaits du résultat final."
+      }
+    ]
+  },
+
+   "gallery": {
+  "title": "Galerie de Projets",
+  "categories": {
+    "exterior": "Peinture Extérieure",
+    "interior": "Peinture Intérieure",
+    "flooring": "Installation de Planchers",
+    "drywall": "Cloisons Sèches & Rénovation",
+    "landscaping": "Aménagement Paysager & Entretien",
+    "beforeafter": "Avant & Après",
+    "winter": "Services d’Hiver",
+    "general": "Projets Généraux",
+    "videos": "Vidéos"
+  }
+ },
+
+ "services": {
+  "title": "Nos services",
+  "items": {
+    "interior": {
+      "title": "Peinture intérieure",
+      "description": "Peinture professionnelle pour l'intérieur de votre maison.",
+      "features": ["Murs, plafonds, moulures", "Consultation couleur", "Peintures de haute qualité"],
+      "duration": "1 à 3 jours selon la surface",
+      "price": "À partir de 500 $"
+    },
+    "exterior": {
+      "title": "Peinture extérieure",
+      "description": "Peinture durable pour les surfaces extérieures.",
+      "features": ["Murs, clôtures, garages", "Revêtements résistants aux intempéries", "Nettoyage haute pression inclus"],
+      "duration": "2 à 5 jours",
+      "price": "À partir de 800 $"
+    },
+    "cabinets": {
+      "title": "Peinture d'armoires",
+      "description": "Rafraîchissez vos armoires de cuisine ou de salle de bains.",
+      "features": ["Cuisine et salle de bains", "Option pulvérisation ou pinceau", "Produits écologiques"],
+      "duration": "2 à 4 jours",
+      "price": "À partir de 600 $"
+    },
+    "cleaning": {
+      "title": "Nettoyage résidentiel",
+      "description": "Nettoyage en profondeur pour maisons et appartements.",
+      "features": ["Sols, fenêtres, salles de bains", "Hebdomadaire ou ponctuel", "Services de désinfection"],
+      "duration": "4 à 8 heures",
+      "price": "À partir de 150 $"
+    },
+    "pressure": {
+      "title": "Nettoyage à pression",
+      "description": "Éliminez la saleté des surfaces dures.",
+      "features": ["Entrées, patios, terrasses", "Méthodes écologiques", "Équipement puissant"],
+      "duration": "1 jour",
+      "price": "À partir de 250 $"
+    },
+    "remodeling": {
+      "title": "Rénovation extérieure",
+      "description": "Améliorez l'apparence extérieure de votre maison.",
+      "features": ["Façades, portes, bardage", "Styles modernes", "Valeur immobilière accrue"],
+      "duration": "1 à 2 semaines",
+      "price": "À partir de 3000 $"
+    },
+    "landscaping": {
+      "title": "Aménagement paysager",
+      "description": "Conception et entretien complets du jardin.",
+      "features": ["Tonte de pelouse", "Plantation et paillage", "Systèmes d'irrigation"],
+      "duration": "Selon le projet",
+      "price": "À partir de 500 $"
+    },
+
+    "drywall": {
+      "title": "Réparation de cloison sèche",
+      "description": "Réparation des trous ou fissures dans les cloisons sèches",
+      "features": ["Réparation de murs et plafonds", "Correction des joints", "Ponçage et apprêt de la surface"],
+      "duration": "1 à 2 jours",
+      "price": "À partir de 200 $"
+    },
+
+    "wallpaper": {
+      "title": "Installation de papier peint",
+      "description": "Installation professionnelle de papier peint",
+      "features": ["Préparation de la surface", "Alignement précis des motifs", "Application sans bulles"],
+      "duration": "1 à 2 jours",
+      "price": "À partir de 250 $"
+    },
+
+    "commercial": {
+      "title": "Nettoyage commercial",
+      "description": "Services de nettoyage professionel pour entreprises at bureaux.",
+      "features": ["Nettoyag de bureaux", "Desinfectiondes espaces de travail", "Horaires Flexibles"],
+      "duration": "1 à 3 jours ",
+      "price": "From $400"
+    }, 
+    
+    "floor": {
+      "title": "Polissage de sol",
+      "description": "Redonnez de l'eclat q vos sols.",
+      "features": ["Bois,carrelage, marbre", "Lustrage et cirage", "Finitions antiderapantes"],
+      "duration": "1 jour",
+      "price": "A partir de $300"
+    },
+
+    "gutter": {
+      "title": "Nettoyage de gouttières",
+      "description": "Assurez un bon drainage avec des gouttières propres",
+      "features": ["Élimination des débris", "Inspection des fuites", "Rinçage des descentes"],
+      "duration": "Demi-journée",
+      "price": "À partir de 150 $"
+    }, 
+
+    "windows": {
+      "title": "Nettoyage de vitres",
+      "description": "Vitres impeccables pour maisons et bureaux",
+      "features": ["Verre intérieur et extérieur", "Finition sans traces", "Nettoyage de fenêtres à étages"],
+      "duration": "1 jour",
+      "price": "À partir de 200 $"
+   },
+    
+    "roof": {
+      "title": "Nettoyage de toiture",
+      "description": "Éliminez la mousse et les saletés de votre toit",
+      "features": ["Élimination des algues et mousses", "Lavage doux", "Prévention des dommages"],
+      "duration": "1 jour",
+      "price": "À partir de 450 $"
+   },
+
+    "deck": {
+     "title": "Peinture de terrasses et clôtures",
+     "description": "Protégez et embellissez vos structures extérieures en bois",
+     "features": ["Teinture ou peinture", "Finitions résistantes aux intempéries", "Protection du bois"],
+     "duration": "1 à 2 jours",
+     "price": "À partir de 350 $"
+   },
+
+   "garage": {
+     "title": "Revêtement de sol de garage",
+     "description": "Protection durable et esthétique pour le sol du garage",
+     "features": ["Options époxy et polyuréthane", "Résistant à l'huile et aux produits chimiques", "Surface antidérapante"],
+     "duration": "2 jours",
+     "price": "À partir de 600 $"
+   },
+
+  "tile": {
+    "title": "Nettoyage des carreaux et joints",
+    "description": "Redonnez de l'éclat à vos surfaces carrelées",
+    "features": ["Nettoyage en profondeur des joints", "Élimination de la moisissure", "Salles de bain et cuisines"],
+    "duration": "1 jour",
+    "price": "À partir de 250 $"
+  },
+
+    "move": {
+     "title": "Nettoyage de déménagement",
+     "description": "Nettoyage complet avant ou après un déménagement",
+     "features": ["Nettoyage en profondeur", "Nettoyage des appareils et luminaires", "Espace prêt à vivre"],
+     "duration": "1 à 2 jours",
+     "price": "À partir de 350 $"
+  },
+
+   "carpets": {
+     "title": "Nettoyage de tapis",
+     "description": "Nettoyage en profondeur des tapis",
+     "features": ["Nettoyage à la vapeur et à sec", "Élimination des odeurs et taches", "Sûr pour enfants et animaux"],
+     "duration": "1 jour",
+     "price": "À partir de 180 $"
+  },
+
+    "postconstruction": {
+      "title": "Nettoyage après construction",
+      "description": "Nettoyage complet après travaux",
+      "features": ["Élimination des débris et poussière", "Nettoyage des surfaces et fenêtres", "Polissage final avant emménagement"],
+      "duration": "1 à 3 jours",
+      "price": "À partir de 500 $"
+       }
+
+  }
+
+},
+ 
+ 
+  "menu": {
+    "home": "Accueil",
+    "about": "À propos",
+    "gallery": "Galerie",
+    "testimonials": "Témoignages",
+    "services": "Services",
+    "contact": "Contact",
+    "help": "Aide"
+  }
+
+
+ }
+

@@ -1,0 +1,250 @@
+{
+  "home": {
+    "title": "Welcome to Services Saleniet Inc.",
+    "subtitle": "Professional painting and cleaning for your home or business.",
+    "cta": "Contact us"
+  },
+  "about": {
+    "title": "About Us",
+    "content": "We provide high-quality painting and cleaning services tailored to your needs."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "email": "Email",
+    "phone": "Phone"
+  },
+  "help": {
+    "title": "Help & Support",
+    "faq": "Frequently Asked Questions",
+    "support": "Need help? Contact our support team."
+  },
+
+  "testimonials": {
+         "title": "What Our Clients Say",
+      "subtitle": "Feedback from homeowners across Montreal.",
+      "location": "Montreal, QC",
+         "items": [
+      {
+        "name": "Marie Dupont",
+        "city": "Montreal",
+        "text": "The Services Saleniet team did an exceptional job with the interior painting of my house. They arrived on time, worked very carefully, and the final result is beautiful. I highly recommend them."
+      },
+      {
+        "name": "Jean-Pierre Martin",
+        "city": "Laval",
+        "text": "We hired Services Saleniet for residential cleaning and we are very satisfied. The house looks spotless and the service is very professional. We will definitely hire them again."
+      },
+      {
+        "name": "Sophie Tremblay",
+        "city": "Longueuil",
+        "text": "Fast, efficient, and very professional service. The team transformed the exterior appearance of our home with a new paint job. The result exceeded our expectations."
+      },
+      {
+        "name": "Daniel Gagnon",
+        "city": "Montreal",
+        "text": "Excellent experience with Services Saleniet. The team is very respectful, works cleanly, and completes the project on time. I highly recommend their services."
+      },
+      {
+        "name": "Isabelle Roy",
+        "city": "Brossard",
+        "text": "We used their services for cleaning and exterior renovation. The result is fantastic. A very reliable team that pays attention to every detail."
+      },
+      {
+        "name": "Luc Deschamps",
+        "city": "Montreal",
+        "text": "Services Saleniet did a remarkable job with the exterior painting of our home. The team is professional, organized, and very attentive to detail. We are extremely satisfied with the final result."
+      }
+    ] 
+     },
+ 
+  "services": {
+  "title": "Our Services",
+  "items": {
+    "interior": {
+      "title": "Interior Painting",
+      "description": "Professional painting for the interior of your home.",
+      "features": ["Walls, ceilings, trims", "Color consultation", "High-quality paints"],
+      "duration": "1-3 days depending on area",
+      "price": "From $500"
+    },
+    
+    "exterior": {
+      "title": "Exterior Painting",
+      "description": "Durable painting for exterior surfaces.",
+      "features": ["Walls, fences, garages", "Weather-resistant coatings", "Power washing included"],
+      "duration": "2-5 days",
+      "price": "From $800"
+    },
+   
+    "cabinets": {
+      "title": "Cabinet Painting",
+      "description": "Refresh your kitchen or bathroom cabinets.",
+      "features": ["Kitchen and bathroom", "Spray or brush options", "Eco-friendly products"],
+      "duration": "2-4 days",
+      "price": "From $600"
+    },
+   
+    "cleaning": {
+      "title": "Residential Cleaning",
+      "description": "Detailed cleaning for houses and apartments.",
+      "features": ["Floors, windows, bathrooms", "Weekly or one-time", "Disinfection services"],
+      "duration": "4-8 hours",
+      "price": "From $150"
+    },
+    
+    "pressure": {
+      "title": "Pressure Washing",
+      "description": "Remove dirt and stains from hard surfaces.",
+      "features": ["Driveways, patios, decks", "Eco-safe methods", "Powerful equipment"],
+      "duration": "1 day",
+      "price": "From $250"
+    },
+    
+    "remodeling": {
+      "title": "Exterior Remodeling",
+      "description": "Upgrade your home's exterior for curb appeal.",
+      "features": ["Facades, doors, siding", "Modern styles", "Increased property value"],
+      "duration": "1-2 weeks",
+      "price": "From $3000"
+    },
+
+    "landscaping": {
+      "title": "Landscaping",
+      "description": "Complete lawn and garden design and care.",
+      "features": ["Lawn mowing", "Planting and mulching", "Irrigation systems"],
+      "duration": "Varies by project",
+      "price": "From $500"
+    },
+
+    "drywall": {
+      "title": "Drywall Repair",
+      "description": "Patch and repair holes or cracks in drywall",
+      "features": ["Wall and ceiling patching", "Seam and joint repair", "Surface sanding and priming"],
+      "duration": "1–2 days",
+      "price": "From $200"
+     },
+
+    "wallpaper": {
+      "title": "Wallpaper Installation",
+      "description": "Professional wallpaper installation services",
+      "features": ["Surface preparation", "Precise pattern alignment", "Bubble-free application"],
+      "duration": "1–2 days",
+      "price": "From $250"
+     },
+
+
+    "commercial": {
+      "title": "Commercial Cleaning",
+      "description": "Professional cleaning services for businesses and offices.",
+      "features": ["Ofices cleaning", "Sanitization of workspaces", "Flexible scheduling"],
+      "duration": "1 or 2 days",
+      "price": "From $400"
+    }, 
+
+    "floor": {
+      "title": "Floor Polishing",
+      "description": "Make your flooors shine like .new",
+      "features": ["Wood, tile and marble", "Buffing and waxing", "Slip-resistant finishes"],
+      "duration": "1 day",
+      "price": "From $300"
+    },
+
+    "gutter": {
+      "title": "Gutter Cleaning",
+      "description": "Ensure proper drainage with clean gutters",
+      "features": ["Debris removal", "Inspection for leaks", "Downspout flushing"],
+      "duration": "Half day",
+      "price": "From $150"
+    },
+
+    "windows": {
+      "title": "Window Cleaning",
+      "description": "Crystal clear windows for homes and offices",
+      "features": ["Interior and exterior glass", "Streak-free finish", "Multi-story window cleaning"],
+      "duration": "1 day",
+      "price": "From $200"
+    },
+
+    "roof": {
+      "title": "Roof Cleaning",
+      "description": "Remove moss and buildup from your roof",
+      "features": ["Algae and moss removal", "Gentle pressure wash", "Prevent roof damage"],
+      "duration": "1 day",
+      "price": "From $450"
+    },
+
+    "deck": {
+      "title": "Deck & Fence Painting",
+      "description": "Protect and beautify outdoor wood structures",
+      "features": ["Staining or painting", "Weatherproof finishes", "Wood protection"],
+      "duration": "1–2 days",
+      "price": "From $350"
+    },
+
+    "garage": {
+      "title": "Garage Floor Coating",
+      "description": "Durable and attractive garage floor protection",
+      "features": ["Epoxy and polyurethane options", "Resistant to oil and chemicals", "Slip-resistant surface"],
+      "duration": "2 days",
+      "price": "From $600"
+    }, 
+
+    "tile": {
+      "title": "Tile & Grout Cleaning",
+      "description": "Restore the shine of your tile surfaces",
+      "features": ["Deep cleaning for grout", "Mildew removal", "Bathrooms and kitchens"],
+      "duration": "1 day",
+      "price": "From $250"
+    }, 
+
+    "move": {
+      "title": "Move-In / Move-Out Cleaning",
+      "description": "Thorough cleaning for moving in or out",
+      "features": ["Deep cleaning of all surfaces", "Appliance and fixture cleaning", "Ready-to-live space"],
+      "duration": "1–2 days",
+      "price": "From $350"
+    },
+
+    "carpets": {
+      "title": "Carpet Cleaning",
+      "description": "Deep cleaning for carpets",
+      "features": ["Steam and dry cleaning", "Odor and stain removal", "Safe for children and pets"],
+      "duration": "1 day",
+      "price": "From $180"
+    },
+
+    "postconstruction": {
+      "title": "Post-Construction Cleaning",
+      "description": "Thorough cleaning after construction or renovation",
+      "features": ["Debris and dust removal", "Surface and window cleaning", "Final polish for occupancy"],
+      "duration": "1–3 days",
+      "price": "From $500"
+    }
+
+    
+  }
+
+},
+
+  
+    "menu": {
+    "home": "Home",
+    "about": "About",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "services": "Services",
+    "contact": "Contact",
+    "help": "Help"
+  }
+
+
+}
+
+
+
+
+
+
+
+
+

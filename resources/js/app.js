@@ -1,28 +1,30 @@
-//-------------- IMPORT ALL LIBRARY MODULES ------------------//
+// ---------------- IMPORT ALL LIBRARY MODULES ------------------//
+import '../css/app.css';
 import { createApp } from 'vue';
-import {createRouter, createWebHistory} from 'vue-router'
-//--------------- END ALL LIBRARY MODULES ------------------//
+import { createRouter, createWebHistory } from 'vue-router';
+
+
+// ---------------- END ALL LIBRARY MODULES --------------------//
 
 // Routes
-import routes from './routes'
-
+import routes from './routes';
+import i18n from './i18n';
 // Main App Component
-import App from './views/layouts/App'
+import App from './views/layouts/App';
+
 
 
 // Router instance
-const router = createRouter({
-    history: createWebHistory(),
-    routes,
+const Router = createRouter({
+  history: createWebHistory(),
+  routes,
 })
 
 // Init App
-const app = createApp(App)
+const app = createApp(App);
+app.use(Router);
+app.use(i18n);
+app.mount('#app');
 
-// Init router into app
-app.use(router)
 
-// Mount the App
-app.mount('#app')
 
-// Done.....!

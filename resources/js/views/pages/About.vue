@@ -1,8 +1,6 @@
 <template>
-	<div class="container text-center">
-		<h1>{{ $route.name }} Page Component</h1>
-	</div>
+  <div class="about">
+    <h1>{{ $t("about.title") }}</h1>
+    <p>{{ $t("about.content") }}</p>
+  </div>
 </template>
-<script>
-	export default {};
-</script>
